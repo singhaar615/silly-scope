@@ -53,7 +53,6 @@ ADC triggering, polling/interrupt/DMA use, buffer sizes, and PC transport will b
 | `Hardware/` | Prototype wiring, standalone schematic, and separate BOMs |
 | `Docs/` | Requirements, architecture, interfaces, and operating instructions |
 | `Tests/` | Test procedures, results, and measurement captures |
-| `Tools/` | Host-side logging or plotting utilities |
 
 ## Validation and Next Steps
 
