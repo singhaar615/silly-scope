@@ -50,7 +50,7 @@ ADC triggering, polling/interrupt/DMA use, buffer sizes, and PC transport will b
 | Folder | Contents |
 | --- | --- |
 | `Firmware/` | C source, CubeMX configuration, and build files |
-| `Hardware/` | Prototype wiring, standalone schematic, and separate BOMs |
+| `Hardware/` | Prototype wiring, standalone schematic, and BOMs |
 | `Docs/` | Requirements, architecture, interfaces, and operating instructions |
 | `Tests/` | Test procedures, results, and measurement captures |
 
