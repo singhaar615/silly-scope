@@ -23,7 +23,7 @@ The planned system acquires two analog channels, displays one selected channel o
 ## Hardware
 
 - **MCU board:** STM32 NUCLEO-L432KC.
-- **Display:** ERM19296-1 LCD with ST75256 controller; exact variant and wiring to be confirmed.
+- **Display:** ERM19296-1 LCD with ST75256 controller.
 - **Controls:** Push buttons and status LEDs.
 - **Inputs:** Low-voltage signals referenced to prototype ground.
 
