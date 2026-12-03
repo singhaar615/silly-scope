@@ -22,4 +22,4 @@ extern uint8_t UserRxBufferFS[];
 
 I saved the edits in the project CubeIDE had open and rebuilt. The final build finished with **0 errors**. One detail worth remembering for the next build: the console also prints “0 errors” after `make clean`. The result I was looking for was the one after `make all`.
 
-I stopped there for this session. Next up is flashing the NUCLEO-L432KC, checking for **SCOPE** on the LCD, and pressing REC to see whether the Python receiver picks up samples from the board.
+I stopped there for this session. Next up was flashing the NUCLEO-L432KC, checking for **SCOPE** on the LCD, and pressing REC to see whether the Python receiver picks up samples from the board.
