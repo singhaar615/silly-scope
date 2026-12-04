@@ -45,7 +45,7 @@ ADC triggering, polling/interrupt/DMA use, buffer sizes, and PC transport will b
 
 **Tools:** Embedded C, STM32CubeMX, STM32 development/debug tools.
 
-## Planned Repository Structure
+## Repository Structure
 
 | Folder | Contents |
 | --- | --- |
@@ -54,14 +54,4 @@ ADC triggering, polling/interrupt/DMA use, buffer sizes, and PC transport will b
 | `Docs/` | Requirements, architecture, interfaces, and operating instructions |
 | `Tests/` | Test procedures, results, and measurement captures |
 
-## Validation and Next Steps
-
-- [ ] Finalize requirements and pin assignments.
-- [ ] Bring up the LCD, buttons, and indicators.
-- [ ] Validate ADC readings with known signals.
-- [ ] Integrate channel selection and waveform rendering.
-- [ ] Implement and verify PC recording.
-- [ ] Measure sampling timing, voltage accuracy, display refresh, and logging throughput.
-- [ ] Test concurrent operation, buffer handling, and sample loss.
-- [ ] Publish build instructions, results, and a demonstration.
 
