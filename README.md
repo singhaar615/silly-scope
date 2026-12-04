@@ -3,7 +3,7 @@
 A two-channel oscilloscope project focused on embedded C, STM32 peripherals, SPI communication, and hardware prototyping.
 
 **Platform:** STM32 NUCLEO-L432KC  
-**Status:** In development
+**Status:** Complete
 
 ## Overview
 
