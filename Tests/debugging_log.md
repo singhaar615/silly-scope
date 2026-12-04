@@ -1,6 +1,6 @@
 # SillyScope debugging log
 
-December 3–4, 2026
+December 4-5, 2026
 
 I wanted to show **SCOPE** on the LCD and see a button press on my PC. I broke that into smaller tests so I could tell what was happening at each step.
 
